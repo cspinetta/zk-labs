@@ -19,11 +19,11 @@ How can we commit to a large dataset in a way that allows others to verify indiv
 ## 🧩 Result
 | Metric | Value |
 |--------|-------|
-| Proof length | ... |
-| Verification time | ... |
-| Hash algorithm | ... |
-
-*(To be filled after experiment execution.)*
+| Proof length | O(log n) nodes (32 bytes each) |
+| Verification time | O(log n) hash operations |
+| Hash algorithm | SHA-256 with domain separation |
+| Tree structure | Binary tree with duplicate padding |
+| Domain separation | Leaf: 0x00, Node: 0x01 |
 
 ## 🧠 Learnings
 - A Merkle tree provides **logarithmic proof size** relative to the dataset size, making it scalable for verification.  

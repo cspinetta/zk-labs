@@ -14,7 +14,7 @@ Each lab includes:
 
 | Lab | Title | Focus | Status | Description |
 |-----|--------|--------|--------|-------------|
-| **01** | **Merkle Commitments** | Commitments, inclusion proofs | 🧠 In Progress | The goal is to build and analyze **Merkle trees** as cryptographic commitments. The lab implements a tree structure, generates proofs for leaf inclusion, and verifies them using only the root hash. It introduces commitment schemes, hash-based integrity, and the concept of succinct verifiability — the foundation of most Zero-Knowledge systems. |
+| **01** | **Merkle Commitments** | Commitments, inclusion proofs | ✅ Completed | The goal is to build and analyze **Merkle trees** as cryptographic commitments. The lab implements a tree structure, generates proofs for leaf inclusion, and verifies them using only the root hash. It introduces commitment schemes, hash-based integrity, and the concept of succinct verifiability — the foundation of most Zero-Knowledge systems. |
 | **02** | **Hash Preimage Proof** | zkSNARK basics (Groth16) | ⏳ Planned | Focused on creating a first **Zero-Knowledge Proof** using a Groth16 zkSNARK circuit. The goal is to prove knowledge of a secret `x` such that `H(x) = h`, without revealing `x`. It introduces the notion of witnesses, public inputs, constraints, and trusted setups, forming the base for understanding ZK circuits. |
 | **03** | **Merkle Membership Proof** | Private set membership | ⏳ Planned | Builds upon the first two labs by combining Merkle commitments with Zero-Knowledge techniques. The experiment proves that a hidden leaf belongs to a known Merkle root without disclosing its value or position. This type of private set membership proof underpins privacy-preserving systems such as Tornado Cash or Semaphore. |
 | **04** | **Range Proof** | Value ranges, Halo2 or Bulletproofs | ⏳ Planned | Explores proofs of numerical relationships. The objective is to demonstrate that a secret number `x` lies within a valid range (for example, `0 ≤ x < 2^32`) without revealing the actual value. It introduces constraint systems, arithmetic gadgets, and modular reasoning, often used in confidential transactions. |
@@ -49,6 +49,6 @@ zk-labs/
 
 Software Engineer exploring practical applications of Zero-Knowledge cryptography.
 
-## 📜 License
+## License
 
 [MIT License](LICENSE)
