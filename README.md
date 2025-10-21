@@ -1,5 +1,8 @@
 # zk-labs
 
+[![CI](https://github.com/cspinetta/zk-labs/actions/workflows/ci.yml/badge.svg)](../../actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
 **Hands-on experiments exploring Zero-Knowledge (ZK) systems and concepts.**
 
 `zk-labs` is a collection of small, self-contained labs documenting practical experiments, learnings, and insights for exploring Zero-Knowledge proofs, verifiable computation, and privacy-preserving systems.
